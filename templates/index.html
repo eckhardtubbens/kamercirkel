@@ -384,6 +384,14 @@
                             {{ item.composer }}{% if item.ensemble %} · {{ item.ensemble }}{% endif %}
                         </p>
 
+                        {% if item.movements %}
+                        <ol class="programme-movements">
+                            {% for movement in item.movements %}
+                            <li>{{ movement }}</li>
+                            {% endfor %}
+                        </ol>
+                        {% endif %}
+
                         {% if item.musicians or item.instruments %}
                         <p class="programme-details">
                             {{ item.musicians | default("") }}{% if item.musicians and item.instruments %} · {% endif %}{{ item.instruments | default("") }}

@@ -37,10 +37,31 @@ events:
         piece: "Vioolsonate nr. 1 in D groot, op. 12 nr. 1, deel 1: Allegro con brio"
       - composer: "C. Debussy"
         piece: "Vioolsonate in g klein, L. 140"
+
   - date: "2026-12-02"
     start_time: "20:30"
     end_time: "22:00"
     price: 0
+    programme:
+      - composer: "Gioachino Rossini (1792–1868)"
+        piece: "Duetto in D majeur voor cello en contrabas"
+        movements:
+          - "1. Allegro"
+          - "2. Andante molto"
+          - "3. Allegro"
+        musicians: "Melle de Vries – cello; Floris Sluiter – contrabas"
+      - composer: "Alexander Glazunov (1865–1936)"
+        piece: "Chant du Ménestrel, op. 71"
+        musicians: "Vera Kerstens – piano; Melle de Vries – cello"
+      - composer: "Eugène Ysaÿe (1858–1931)"
+        piece: "Sonate nr. 2 in a-klein, op. 27 nr. 2 (Jacques Thibaud)"
+        movements:
+          - "1. Obsession – Prélude"
+          - "2. Malinconia"
+          - "3. Danse des ombres – Sarabande"
+          - "4. Les Furies"
+        musicians: "Eckhardt Ubbens – viool"
+
 
   - date: "2026-10-07"
     start_time: "20:30"

@@ -338,6 +338,16 @@ h2 {
     font-size: 0.9rem;
 }
 
+.programme-movements {
+    margin: 0.8rem 0 0;
+    padding-left: 1.25rem;
+    font-size: 0.95rem;
+}
+
+.programme-movements li {
+    margin: 0.15rem 0;
+}
+
 .programme-duration {
     display: block;
     margin-top: 0.8rem;
