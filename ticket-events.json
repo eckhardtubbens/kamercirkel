@@ -84,9 +84,9 @@
           "composer": "Gioachino Rossini (1792–1868)",
           "piece": "Duetto in D majeur voor cello en contrabas",
           "movements": [
-            "1. Allegro",
-            "2. Andante molto",
-            "3. Allegro"
+            "Allegro",
+            "Andante molto",
+            "Allegro"
           ],
           "musicians": "Melle de Vries – cello; Floris Sluiter – contrabas"
         },
@@ -99,10 +99,10 @@
           "composer": "Eugène Ysaÿe (1858–1931)",
           "piece": "Sonate nr. 2 in a-klein, op. 27 nr. 2 (Jacques Thibaud)",
           "movements": [
-            "1. Obsession – Prélude",
-            "2. Malinconia",
-            "3. Danse des ombres – Sarabande",
-            "4. Les Furies"
+            "Obsession – Prélude",
+            "Malinconia",
+            "Danse des ombres – Sarabande",
+            "Les Furies"
           ],
           "musicians": "Eckhardt Ubbens – viool"
         }
